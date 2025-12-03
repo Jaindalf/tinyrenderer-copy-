@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/Pranjal/Downloads/tiny/build",
+  "command": "C:\\MinGW\\bin\\g++.exe   -g -std=gnu++1z -Wall -o CMakeFiles\\tinyrenderer.dir\\main.cpp.obj -c C:\\Users\\Pranjal\\Downloads\\tiny\\main.cpp",
+  "file": "C:/Users/Pranjal/Downloads/tiny/main.cpp",
+  "output": "CMakeFiles/tinyrenderer.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Pranjal/Downloads/tiny/build",
+  "command": "C:\\MinGW\\bin\\g++.exe   -g -std=gnu++1z -Wall -o CMakeFiles\\tinyrenderer.dir\\tgaimage.cpp.obj -c C:\\Users\\Pranjal\\Downloads\\tiny\\tgaimage.cpp",
+  "file": "C:/Users/Pranjal/Downloads/tiny/tgaimage.cpp",
+  "output": "CMakeFiles/tinyrenderer.dir/tgaimage.cpp.obj"
+}
+]
