@@ -1,2 +1,2 @@
 # tinyrenderer-copy-
-This is a recreation of the tinyrenderer by ssloy
+This is a replication of the tinyrenderer by ssloy
