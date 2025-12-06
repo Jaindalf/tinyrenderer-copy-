@@ -1,3 +1,0 @@
-C:/Users/Pranjal/Downloads/tiny/build/CMakeFiles/tinyrenderer.dir
-C:/Users/Pranjal/Downloads/tiny/build/CMakeFiles/edit_cache.dir
-C:/Users/Pranjal/Downloads/tiny/build/CMakeFiles/rebuild_cache.dir
